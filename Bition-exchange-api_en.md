@@ -34,7 +34,7 @@ Welcome to the Bition-exchange-api wiki!
 ## 3.General
 Signature：
 
-The request PARMs need to be sorted by initial letters，then link the all PARMs and keyvalue as a string. at the end, add "sign=MD5(string+secretKey)"。Notice: If the value of a PARM is null, then don't add it into the string.
+The request PARMs need to be sorted by initial letters，then link all the PARMs and keyvalues as a string. at the end, add "sign=MD5(string+secretKey)"。Notice: If the value of a PARM is null, then don't add it into the string.
 
 For example, the PARMs are:
 ```
@@ -52,7 +52,7 @@ string = country86mobile15882133579password654321zztime1516007278
 
 sign=MD5(string+secretKey)
 ```
-## 4.post  Please submit request PARMs in form format
+## 4.post (Please submit request PARMs in form format)
 ```
 content-type:application/x-www-form-urlencoded
 ```
@@ -78,27 +78,27 @@ content-type:application/x-www-form-urlencoded
 |100007|invalid IP address|
 |110002|unknown currency code|
 
-## Symbol(symbol)
+## 6.Symbol of trading pairs (symbol)
 
-|Currency|BTC|USDT|ETH|
+|Currency|BTC Trading|USDT Trading|ETH Trading|
 |:---|:---|:---|:---|
 |btc|-|btcusdt|-|
 |eth|ethbtc|ethusdt|-|
 |mvp|mvpbtc|mvpusdt|mvpeth|
 |ht|htbtc|htusdt|hteth|
 
-## 6.API
+## 7.API
 ### 1) /open/api/all_order —— Get all orders, including completed and cancelled orders.(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 |pageSize|Optional|size of pages|
 |page|Optional|page number|
 |api_key|Required|api_key|
 |time|Required|timestamp|
 |sign|Required|signature|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -177,14 +177,14 @@ Back
 ### 2) /open/api/all_trade Get all trade history (get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 |pageSize|Optional|size of pages|
 |page|Optional|page number|
 |api_key|Required|api_key|
 |time|Required|timestamp|
 |sign|Required|signature|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -269,12 +269,12 @@ Back
 |PARMs|Type|Description|
 |:---|:---|:---|
 |order_id|Required|Order ID|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 |api_key|Required|api_key|
 |time|Required|timestamp|
 |sign|Required|signature|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -287,7 +287,7 @@ Back
 |:---|:---|:---|
 |Null|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -344,13 +344,13 @@ Back
 |type|Required|Type of order，1:limit order、2:market order|
 |volume|Required|Volume（multi-meaning，reused code）;<br>type=1:means total number;<br>type=2:means total price when buying，means total number when selling.|
 |price|Optional|price of order：type=2：not required|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 |fee_is_user_exchange_coin|Optional|0，when platform coin is listing, this PARM indicates whether to use the platform coin to pay the fee，0.No，1.Yes|
 |api_key|Required|api_key|
 |time|Required|timestamp|
 |sign|Required|signature|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -361,10 +361,10 @@ Back
 ### 6) /open/api/get_records Get candlestick chart(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 |period|Required|the unit is minutes. 1 minute=1，1 day=1440|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -394,9 +394,9 @@ Back
 ### 7) /open/api/get_ticker Get market price(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -418,9 +418,9 @@ Back
 ### 8) /open/api/get_trades Get the trade history of market(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -452,10 +452,10 @@ Back
 ### 9) /open/api/market_dept Get the depth of market(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
 |type|Required|Depth type，step0，step1，step2|
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -485,7 +485,7 @@ Back
 
 ### 10) /open/api/market Get the newest price of each trading pair(get)
 
-Back
+Response:
 
 |Key|Example|Description|
 |:---|:---|:---|
@@ -511,22 +511,22 @@ Back
 ```
 ### 11) /open/api/new_order Get the current order，including the completed and cancelled order(get)
 
-|参数|填写类型|说明|
+|PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|pageSize|选填|页面大小|
-|page|选填|页码|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
+|pageSize|Optional|size of pages|
+|page|Optional|page number|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Response:
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
     "count": 10,
@@ -596,18 +596,18 @@ Back
     ]
 }
 ```
-### 12) /open/api/order_info 获取订单详情(get)
-|参数|填写类型|说明|
+### 12) /open/api/order_info Get the information of the order(get)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|order_id|必填|订单ID|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|order_id|Required|orderID|
+|symbol|Required|Symbol，For example: ethbtc. See the table "Symbol of trading pairs"|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Response:
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
 |msg|"suc"|code>0失败|
@@ -648,7 +648,7 @@ Back
 ```
 
 ### 13) /open/api/user/account 资产余额(get)
-|参数|填写类型|说明|
+|PARMs|Type|Description|
 |:---|:---|:---|
 |api_key|必填|api_key|
 |time|必填|时间戳|
