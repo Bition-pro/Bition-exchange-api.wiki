@@ -32,11 +32,11 @@ Welcome to the Bition-exchange-api wiki!
 ```https://openapi.bition.pro/exchange-open-api```
 
 ## 3.General
-Authentication：
+Signature：
 
-请求参数按照首字母排序，然后以keyvalue的形式拼接成字符串string，最后sign=MD5(string+secretKey)。注意：如果请求参数中value为NULL的情况，则在拼接字符串时不计入签名字符串。
+The request PARMs need to be sorted by initial letters，then link the all PARMs and keyvalue as a string. at the end, add "sign=MD5(string+secretKey)"。Notice: If the value of a PARM is null, then don't add it into the string.
 
-例如：参数如下：
+For example, the PARMs are:
 ```
 {
 	country = 86;
@@ -46,7 +46,7 @@ Authentication：
 }
 ```
  
-按照参数首字母排序拼接后：
+Sort the PARMs by initials and link the values with them：
 ```
 string = country86mobile15882133579password654321zztime1516007278
 
@@ -69,18 +69,18 @@ content-type:application/x-www-form-urlencoded
 |13|program error|
 |19|insufficient balance|
 |22|order is not exist|
-|23|缺少交易数量参数|
-|24|缺少交易价格参数|
-|100001|系统异常|
-|100002|系统升级|
-|100004|请求参数不合法|
-|100005|参数签名错误|
-|100007|非法IP|
-|110002|未知币种代号|
+|23|transaction amount is missing|
+|24|transaction price is missing|
+|100001|system exception|
+|100002|system update|
+|100004|the request PARM is invalid|
+|100005|the signature of PARM is invalid|
+|100007|invalid IP address|
+|110002|unknown currency code|
 
-## 市场标记(symbol)
+## Symbol(symbol)
 
-|虚拟币|BTC交易区|USDT交易区|ETH交易区|
+|Currency|BTC|USDT|ETH|
 |:---|:---|:---|:---|
 |btc|-|btcusdt|-|
 |eth|ethbtc|ethusdt|-|
@@ -88,23 +88,23 @@ content-type:application/x-www-form-urlencoded
 |ht|htbtc|htusdt|hteth|
 
 ## 6.API
-### 1) /open/api/all_order —— 获取全部委托，包括已成交和已取消(get)
-|参数|填写类型|说明|
+### 1) /open/api/all_order —— Get all orders, including completed and cancelled orders.(get)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|pageSize|选填|页面大小|
-|page|选填|页码|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|symbol|Required|Symbol，For example：ethbtc. See table-1 at the end of the document|
+|pageSize|Required|size of pages|
+|page|Optional|page number|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0 failed|
+|data|below||
 ```
 {
     "count":10,
