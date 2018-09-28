@@ -413,7 +413,7 @@ content-type:application/x-www-form-urlencoded
     "time": 1514466455542
 }
 ```
-### 8) /open/api/get_trades 获取行情成交记录(get)
+### 8) /open/api/get_trades 获取市场成交记录(get)
 |参数|填写类型|说明|
 |:---|:---|:---|
 |symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
