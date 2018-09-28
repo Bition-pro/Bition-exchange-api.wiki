@@ -3,7 +3,9 @@ Welcome to the Bition-exchange-api wiki!
 API key申请和修改，请在“账户 - 我的API”页面进行相关操作。
 
 欢迎做市商参与我们一起成长，可发邮件至[marketing@bition.pro](marketing@bition.pro)
-[中文API文档](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-%E4%B8%AD%E6%96%87)
+
+[中文API文档](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn)
+
 [English Documents](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en)
 # Bition-exchange-api
 ## 1.目录
