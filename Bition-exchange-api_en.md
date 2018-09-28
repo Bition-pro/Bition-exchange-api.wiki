@@ -12,7 +12,7 @@ Welcome to the Bition-exchange-api wiki!
 
 * /open/api/create_order —— Place an order
 
-* /open/api/get_records —— Get %K
+* /open/api/get_records —— Get candlestick chart
 
 * /open/api/get_ticker —— Get market price
 
@@ -22,7 +22,7 @@ Welcome to the Bition-exchange-api wiki!
 
 * /open/api/market —— Get the newest price of each trading pair
 
-* /open/api/new_order —— Get a new order
+* /open/api/new_order —— Get the current order
 
 * /open/api/order_info —— Get the information of the order
 
@@ -52,7 +52,7 @@ string = country86mobile15882133579password654321zztime1516007278
 
 sign=MD5(string+secretKey)
 ```
-## 4.post请求参数采用表单格式提交数据
+## 4.post  Please submit request PARMs in form format
 ```
 content-type:application/x-www-form-urlencoded
 ```
@@ -62,8 +62,8 @@ content-type:application/x-www-form-urlencoded
 |:---|:---|
 |0|success|
 |5|order failed|
-|6|value lower than the Minimum value|
-|7|value higher than the maximum value|
+|6|amount is lower than the Minimum|
+|7|amount is higher than the maximum|
 |8|order cancellation failed|
 |9|transaction frozen|
 |13|program error|
@@ -91,8 +91,8 @@ content-type:application/x-www-form-urlencoded
 ### 1) /open/api/all_order —— Get all orders, including completed and cancelled orders.(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|Required|Symbol，For example：ethbtc. See table-1 at the end of the document|
-|pageSize|Required|size of pages|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|pageSize|Optional|size of pages|
 |page|Optional|page number|
 |api_key|Required|api_key|
 |time|Required|timestamp|
@@ -104,7 +104,7 @@ Back
 |:---|:---|:---|
 |code|0||
 |msg|"suc"|code>0 failed|
-|data|below||
+|data|the example is as below||
 ```
 {
     "count":10,
@@ -174,23 +174,23 @@ Back
     ]
 }
 ```
-### 2) /open/api/all_trade 获取全部成交记录 (get)
-|参数|填写类型|说明|
+### 2) /open/api/all_trade Get all trade history (get)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|pageSize|选填|页面大小|
-|page|选填|页码|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|pageSize|Optional|size of pages|
+|page|Optional|page number|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
     "count":22,
@@ -265,35 +265,35 @@ Back
         ]
 }
 ```
-### 3) /open/api/cancel_order 取消委托单 (post)
-|参数|填写类型|说明|
+### 3) /open/api/cancel_order Cancel an order (post)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|order_id|必填|订单ID|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|order_id|Required|Order ID|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
+|msg|"suc"|code>0failed|
 |data|""||
 
-### 4) /open/api/common/symbols 查询系统支持的所有交易对及精度(get)
-|参数|填写类型|说明|
+### 4) /open/api/common/symbols Get the information and precision of all trading pairs (get)
+|PARMs|Type|Decription|
 |:---|:---|:---|
-|无|
+|Null|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
 	"code": "0",
@@ -337,40 +337,40 @@ Back
 	}]
 }
 ```
-### 5) /open/api/create_order 创建订单(post)
-|参数|填写类型|说明|
+### 5) /open/api/create_order Place an order(post)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|side|必填|买卖方向BUY、SELL|
-|type|必填|挂单类型，1:限价委托、2:市价委托|
-|volume|必填|购买数量（多义，复用字段）;<br>type=1:表示买卖数量;<br>type=2:买则表示总价格，卖表示总个数。|
-|price|选填|委托单价：type=2：不需要此参数|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|fee_is_user_exchange_coin|选填|0，当开放平台币时，此参数表示是否使用用平台币支付手续费，0否，1是|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|side|Required|Buy or Side|
+|type|Required|Type of order，1:limit order、2:market order|
+|volume|Required|Volume（multi-meaning，reused code）;<br>type=1:means total number;<br>type=2:means total price when buying，means total number when selling.|
+|price|Optional|price of order：type=2：not required|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|fee_is_user_exchange_coin|Optional|0，when platform coin is listing, this PARM indicates whether to use the platform coin to pay the fee，0.No，1.Yes|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Back
 
-|字段|实例|说明|
-|:---|:---|:---|
-|code|0||
-|msg|"suc"|code>0失败|
-|data|{“order_id”:123123}|成功返回交易ID|
-
-### 6) /open/api/get_records 获取K线数据(get)
-|参数|填写类型|说明|
-|:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|period|必填|单位为分钟，比如1分钟则为1，一天则为1440|
-
-返回
-
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下|
+|msg|"suc"|code>0failed|
+|data|{“order_id”:123123}|return orderID|
+
+### 6) /open/api/get_records Get candlestick chart(get)
+|PARMs|Type|Description|
+|:---|:---|:---|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|period|Required|the unit is minutes. 1 minute=1，1 day=1440|
+
+Back
+
+|Key|Example|Description|
+|:---|:---|:---|
+|code|0||
+|msg|"suc"|code>0failed|
+|data|the example is as below|
 
 ```
 {
@@ -378,7 +378,7 @@ Back
 	"msg": "suc",
 	"data": [
 		[1536293520, 6482.23000000, 6485.29000000, 6482.23000000, 6485.29000000, 0.00060000],
-		//时间戳,开盘价，最高价，最低价，收盘价，成交量
+		//timestamp,opening price，highest price，lowest price，closing price，Volume
 		[1536293580, 6485.73000000, 6486.90000000, 6485.73000000, 6486.90000000, 0.00070000],
 		[1536293640, 6483.64000000, 6485.13000000, 6483.64000000, 6485.13000000, 0.00080000],
 		[1536293700, 6485.51000000, 6488.20000000, 6485.51000000, 6488.20000000, 0.00110000],
@@ -391,49 +391,49 @@ Back
 	]
 }
 ```
-### 7) /open/api/get_ticker 获取当前行情(get)
-|参数|填写类型|说明|
+### 7) /open/api/get_ticker Get market price(get)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 
 ```
 {
-    "high": 1.12,//最高值
-    "vol": 7232.26315789,//交易量
-    "last": 173.60263169,//最新成交价
-    "low": 0.01,//最低值
-    "buy": "0.01000000",//买一价
-    "sell": "1.12345680",//卖一价
+    "high": 1.12,//highest value
+    "vol": 7232.26315789,//Volume
+    "last": 173.60263169,//latest trading price
+    "low": 0.01,//lowest volume
+    "buy": "0.01000000",//buying price per unit
+    "sell": "1.12345680",//selling price per unit
     "time": 1514466455542
 }
 ```
-### 8) /open/api/get_trades 获取行情成交记录(get)
-|参数|填写类型|说明|
+### 8) /open/api/get_trades Get the trade history of market(get)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 [
     {
-        "amount": 0.55,//成交量
-        "price": 0.18519949,//成交价
+        "amount": 0.55,//Volume
+        "price": 0.18519949,//trading price
         "id": 447121,
-        "type": "buy"//买卖type，买为buy，买sell
+        "type": "buy"//type, buy or sell
     },
     {
         "amount": 16.45,
@@ -449,30 +449,30 @@ Back
     }
 ]
 ```
-### 9) /open/api/market_dept 查询买卖盘深度(get)
-|参数|填写类型|说明|
+### 9) /open/api/market_dept Get the depth of market(get)
+|PARMs|Type|Description|
 |:---|:---|:---|
-|symbol|必填|市场标记，例如：ethbtc。见文档最后表一|
-|type|必填|深度类型，step0，step1，step2|
+|symbol|Required|Symbol，For example: ethbtc. See table-1 at the end of the document|
+|type|Required|Depth type，step0，step1，step2|
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
     "tick":{
-        "asks":[//卖盘
+        "asks":[//ask(selling)
             {22112.22,0.9332},
             {22112.21,0.2},
             {22112.21,0.2},
             {22112.21,0.2},
             {22112.21,0.2},
         ],
-        "bids":[//买盘
+        "bids":[//bid(buying)
             {22111.22,0.9332},
             {22111.21,0.2},
             {22112.21,0.2},
@@ -483,15 +483,15 @@ Back
 }
 ```
 
-### 10) /open/api/market 获取各个币对的最新成交价(get)
+### 10) /open/api/market Get the newest price of each trading pair(get)
 
-返回
+Back
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
 	'btcusdt': 6487.07,
@@ -509,7 +509,7 @@ Back
 	'ethusdt': 228.9
 }
 ```
-### 11) /open/api/new_order 获取当前委托，包括未成交和正在成交的委托(get)
+### 11) /open/api/new_order Get the current order，including the completed and cancelled order(get)
 
 |参数|填写类型|说明|
 |:---|:---|:---|
