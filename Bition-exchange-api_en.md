@@ -80,7 +80,7 @@ content-type:application/x-www-form-urlencoded
 
 ## 6.Symbol of trading pairs (symbol)
 
-|Currency|BTC Trading|USDT Trading|ETH Trading|
+|Currency|BTC Trading zone|USDT Trading zone|ETH Trading zone|
 |:---|:---|:---|:---|
 |btc|-|btcusdt|-|
 |eth|ethbtc|ethusdt|-|
@@ -340,7 +340,7 @@ Response:
 ### 5) /open/api/create_order Place an order(post)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|side|Required|Buy or Side|
+|side|Required|BUY or SELL|
 |type|Required|Type of order，1:limit order、2:market order|
 |volume|Required|Volume（multi-meaning，reused code）;<br>type=1:means total number;<br>type=2:means total price when buying，means total number when selling.|
 |price|Optional|price of order：type=2：not required|
@@ -378,7 +378,7 @@ Response:
 	"msg": "suc",
 	"data": [
 		[1536293520, 6482.23000000, 6485.29000000, 6482.23000000, 6485.29000000, 0.00060000],
-		//timestamp,opening price，highest price，lowest price，closing price，Volume
+		//timestamp,open，high，low，close，Volume
 		[1536293580, 6485.73000000, 6486.90000000, 6485.73000000, 6486.90000000, 0.00070000],
 		[1536293640, 6483.64000000, 6485.13000000, 6483.64000000, 6485.13000000, 0.00080000],
 		[1536293700, 6485.51000000, 6488.20000000, 6485.51000000, 6488.20000000, 0.00110000],
@@ -406,12 +406,12 @@ Response:
 
 ```
 {
-    "high": 1.12,//highest value
+    "high": 1.12,
     "vol": 7232.26315789,//Volume
-    "last": 173.60263169,//latest trading price
-    "low": 0.01,//lowest volume
-    "buy": "0.01000000",//buying price per unit
-    "sell": "1.12345680",//selling price per unit
+    "last": 173.60263169,
+    "low": 0.01,
+    "buy": "0.01000000",//Bid1
+    "sell": "1.12345680",//Ask1
     "time": 1514466455542
 }
 ```
