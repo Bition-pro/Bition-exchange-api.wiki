@@ -34,7 +34,7 @@ Welcome to the Bition-exchange-api wiki!
 ## 3.General
 Signature：
 
-The request PARMs need to be sorted by initial letters，then link all the PARMs and keyvalues as a string. at the end, add "sign=MD5(string+secretKey)"。Notice: If the value of a PARM is null, then don't add it into the string.
+The request PARMs need to be sorted by initial letters，then link all the PARMs and keyvalues as a string. At the end, add "sign=MD5(string+secretKey)"。Notice: If the value of a PARM is null, then don't add it into the string.
 
 For example, the PARMs are:
 ```
