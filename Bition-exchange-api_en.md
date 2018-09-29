@@ -18,7 +18,7 @@
 
 * [/open/api/market_dept](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#9-openapimarket_dept-get-the-depth-of-marketget) —— Get the depth of market
 
-* [/open/api/market](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#10-openapimarket-get-the-newest-price-of-each-trading-pairget) —— Get the newest price of each trading pair
+* [/open/api/market](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#10-openapimarket-get-the-newest-price-of-each-trading-pairget) —— Get the latest price of each trading pair
 
 * [/open/api/new_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#11-openapinew_order-get-the-current-orderincluding-the-completed-and-cancelled-orderget) —— Get the current order
 
@@ -481,7 +481,7 @@ Response:
 }
 ```
 
-### 10) /open/api/market Get the newest price of each trading pair(get)
+### 10) /open/api/market Get the latest price of each trading pair(get)
 
 Response:
 
