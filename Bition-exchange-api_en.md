@@ -4,29 +4,29 @@ Welcome to the Bition-exchange-api wiki!
 ## 1.Contents
 * [/open/api/all_order ](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#1-openapiall_order--get-all-orders-including-completed-and-cancelled-ordersget)—— Get all orders
 
-* [/open/api/all_trade —— Get all trade history](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#2-openapiall_trade-get-all-trade-history-get)
+* [/open/api/all_trade ](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#2-openapiall_trade-get-all-trade-history-get)—— Get all trade history
 
-* [/open/api/cancel_order —— Cancel an order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#3-openapicancel_order-cancel-an-order-post)
+* [/open/api/cancel_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#3-openapicancel_order-cancel-an-order-post) —— Cancel an order
 
-* [/open/api/common/symbols —— Get the information and precision of all trading pairs](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#4-openapicommonsymbols-get-the-information-and-precision-of-all-trading-pairs-get)
+* [/open/api/common/symbols](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#4-openapicommonsymbols-get-the-information-and-precision-of-all-trading-pairs-get) —— Get the information and precision of all trading pairs
 
-* [/open/api/create_order —— Place an order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#5-openapicreate_order-place-an-orderpost)
+* [/open/api/create_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#5-openapicreate_order-place-an-orderpost) —— Place an order
 
-* [/open/api/get_records —— Get candlestick chart](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#6-openapiget_records-get-candlestick-chartget)
+* [/open/api/get_records](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#6-openapiget_records-get-candlestick-chartget) —— Get candlestick chart
 
-* [/open/api/get_ticker —— Get market price](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#7-openapiget_ticker-get-market-priceget)
+* [/open/api/get_ticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#7-openapiget_ticker-get-market-priceget) —— Get market price
 
-* [/open/api/get_trades —— Get the trade history of market](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#8-openapiget_trades-get-the-trade-history-of-marketget)
+* [/open/api/get_trades](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#8-openapiget_trades-get-the-trade-history-of-marketget) —— Get the trade history of market
 
-* [/open/api/market_dept —— Get the depth of market](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#9-openapimarket_dept-get-the-depth-of-marketget)
+* [/open/api/market_dept](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#9-openapimarket_dept-get-the-depth-of-marketget) —— Get the depth of market
 
-* [/open/api/market —— Get the newest price of each trading pair](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#10-openapimarket-get-the-newest-price-of-each-trading-pairget)
+* [/open/api/market](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#10-openapimarket-get-the-newest-price-of-each-trading-pairget) —— Get the newest price of each trading pair
 
-* [/open/api/new_order —— Get the current order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#11-openapinew_order-get-the-current-orderincluding-the-completed-and-cancelled-orderget)
+* [/open/api/new_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#11-openapinew_order-get-the-current-orderincluding-the-completed-and-cancelled-orderget) —— Get the current order
 
-* [/open/api/order_info —— Get the information of the order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#12-openapiorder_info-get-the-information-of-the-orderget)
+* [/open/api/order_info](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#12-openapiorder_info-get-the-information-of-the-orderget) —— Get the information of the order
 
-* [/open/api/user/account —— Get the balance of your account](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#13-openapiuseraccount-get-the-balance-of-your-accountget)
+* [/open/api/user/account](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#13-openapiuseraccount-get-the-balance-of-your-accountget) —— Get the balance of your account
 
 ## 2.Address
 ```https://openapi.bition.pro/exchange-open-api```
