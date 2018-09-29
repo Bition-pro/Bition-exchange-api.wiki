@@ -1,30 +1,30 @@
 # Bition币选中文API文档
 ## 1.目录
-* /open/api/all_order —— 获取全部委托
+* [/open/api/all_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#1-openapiall_order--%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E5%A7%94%E6%89%98%E5%8C%85%E6%8B%AC%E5%B7%B2%E6%88%90%E4%BA%A4%E5%92%8C%E5%B7%B2%E5%8F%96%E6%B6%88get) —— 获取全部委托
 
-* /open/api/all_trade —— 获取全部成交记录
+* [/open/api/all_trade](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#2-openapiall_trade-%E8%8E%B7%E5%8F%96%E5%85%A8%E9%83%A8%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95-get) —— 获取全部成交记录
 
-* /open/api/cancel_order —— 取消挂单
+* [/open/api/cancel_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#3-openapicancel_order-%E5%8F%96%E6%B6%88%E5%A7%94%E6%89%98%E5%8D%95-post) —— 取消挂单
 
-* /open/api/common/symbols —— 查询系统支持的所有交易对及精度
+* [/open/api/common/symbols](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#4-openapicommonsymbols-%E6%9F%A5%E8%AF%A2%E7%B3%BB%E7%BB%9F%E6%94%AF%E6%8C%81%E7%9A%84%E6%89%80%E6%9C%89%E4%BA%A4%E6%98%93%E5%AF%B9%E5%8F%8A%E7%B2%BE%E5%BA%A6get) —— 查询系统支持的所有交易对及精度
 
-* /open/api/create_order —— 下单
+* [/open/api/create_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#5-openapicreate_order-%E5%88%9B%E5%BB%BA%E8%AE%A2%E5%8D%95post) —— 下单
 
-* /open/api/get_records —— 获取K线
+* [/open/api/get_records](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#6-openapiget_records-%E8%8E%B7%E5%8F%96k%E7%BA%BF%E6%95%B0%E6%8D%AEget) —— 获取K线
 
-* /open/api/get_ticker —— 获取当前行情
+* [/open/api/get_ticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#7-openapiget_ticker-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E8%A1%8C%E6%83%85get) —— 获取当前行情
 
-* /open/api/get_trades —— 获取市场成交记录
+* [/open/api/get_trades](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#8-openapiget_trades-%E8%8E%B7%E5%8F%96%E5%B8%82%E5%9C%BA%E6%88%90%E4%BA%A4%E8%AE%B0%E5%BD%95get) —— 获取市场成交记录
 
-* /open/api/market_dept —— 查询买卖盘深度
+* [/open/api/market_dept](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#9-openapimarket_dept-%E6%9F%A5%E8%AF%A2%E4%B9%B0%E5%8D%96%E7%9B%98%E6%B7%B1%E5%BA%A6get) —— 查询买卖盘深度
 
-* /open/api/market —— 获取各个交易对的最新成交价
+* [/open/api/market](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#10-openapimarket-%E8%8E%B7%E5%8F%96%E5%90%84%E4%B8%AA%E5%B8%81%E5%AF%B9%E7%9A%84%E6%9C%80%E6%96%B0%E6%88%90%E4%BA%A4%E4%BB%B7get) —— 获取各个交易对的最新成交价
 
-* /open/api/new_order —— 获取当前委托
+* [/open/api/new_order](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#11-openapinew_order-%E8%8E%B7%E5%8F%96%E5%BD%93%E5%89%8D%E5%A7%94%E6%89%98%E5%8C%85%E6%8B%AC%E6%9C%AA%E6%88%90%E4%BA%A4%E5%92%8C%E6%AD%A3%E5%9C%A8%E6%88%90%E4%BA%A4%E7%9A%84%E5%A7%94%E6%89%98get) —— 获取当前委托
 
-* /open/api/order_info —— 获取订单详情
+* [/open/api/order_info](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#12-openapiorder_info-%E8%8E%B7%E5%8F%96%E8%AE%A2%E5%8D%95%E8%AF%A6%E6%83%85get) —— 获取订单详情
 
-* /open/api/user/account —— 获取资产信息
+* [/open/api/user/account](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#13-openapiuseraccount-%E8%B5%84%E4%BA%A7%E4%BD%99%E9%A2%9Dget) —— 获取资产信息
 
 ## 2.地址
 ```https://openapi.bition.pro/exchange-open-api```
