@@ -60,7 +60,7 @@ content-type:application/x-www-form-urlencoded
 |:---|:---|
 |0|success|
 |5|order failed|
-|6|amount is lower than the Minimum|
+|6|amount is lower than the minimum|
 |7|amount is higher than the maximum|
 |8|order cancellation failed|
 |9|transaction frozen|
