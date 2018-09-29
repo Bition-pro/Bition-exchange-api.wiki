@@ -2,7 +2,7 @@ Bition-exchange-api_en
 Welcome to the Bition-exchange-api wiki!
 # Bition-exchange-api
 ## 1.Contents
-* [/open/api/all_order —— Get all orders](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#1-openapiall_order--get-all-orders-including-completed-and-cancelled-ordersget)
+* [/open/api/all_order ](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#1-openapiall_order--get-all-orders-including-completed-and-cancelled-ordersget)—— Get all orders
 
 * [/open/api/all_trade —— Get all trade history](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#2-openapiall_trade-get-all-trade-history-get)
 
