@@ -1,5 +1,3 @@
-Bition-exchange-api_en
-Welcome to the Bition-exchange-api wiki!
 # Bition-exchange-api
 ## 1.Contents
 * [/open/api/all_order ](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#1-openapiall_order--get-all-orders-including-completed-and-cancelled-ordersget)—— Get all orders
