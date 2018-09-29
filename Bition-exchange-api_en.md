@@ -610,8 +610,8 @@ Response:
 |Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
     "order_info":{
@@ -647,29 +647,29 @@ Response:
 }
 ```
 
-### 13) /open/api/user/account 资产余额(get)
+### 13) /open/api/user/account Get the balance of your account(get)
 |PARMs|Type|Description|
 |:---|:---|:---|
-|api_key|必填|api_key|
-|time|必填|时间戳|
-|sign|必填|签名|
+|api_key|Required|api_key|
+|time|Required|timestamp|
+|sign|Required|signature|
 
-返回
+Response:
 
-|字段|实例|说明|
+|Key|Example|Description|
 |:---|:---|:---|
 |code|0||
-|msg|"suc"|code>0失败|
-|data|如下||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
 ```
 {
-    "total_asset": 432323.23, //总资产
+    "total_asset": 432323.23, //Total assets
     "coin_list": [
         {
             "coin": "btc",
-            "normal": 3.233,//余额账户
-            "locked": 0.233,//冻结账户
-            "btcValuatin": 3.233 //BTC估值
+            "normal": 3.233,//Balance
+            "locked": 0.233,//Frozen funds
+            "btcValuatin": 3.233 //Valuation in BTC
         },
         {
             "coin": "eth",
