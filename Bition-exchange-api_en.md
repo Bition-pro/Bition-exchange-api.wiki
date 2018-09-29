@@ -50,7 +50,7 @@ string = country86mobile15882133579password654321zztime1516007278
 
 sign=MD5(string+secretKey)
 ```
-## 4.post (Please submit request PARMs in form format)
+## 4.Please submit post request PARMs in form format)
 ```
 content-type:application/x-www-form-urlencoded
 ```
