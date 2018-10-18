@@ -26,7 +26,7 @@
 
 * [/open/api/user/account](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#13-openapiuseraccount-%E8%B5%84%E4%BA%A7%E4%BD%99%E9%A2%9Dget) —— 获取资产信息
 
-* [/open/api/get_allticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#13-openapiuseraccount-%E8%B5%84%E4%BA%A7%E4%BD%99%E9%A2%9Dget) —— 获取所有行情信息
+* [/open/api/get_allticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api-zh_cn#14-openapiget_allticker-%E8%8E%B7%E5%8F%96%E6%89%80%E6%9C%89%E8%A1%8C%E6%83%85%E4%BF%A1%E6%81%AFget) —— 获取所有行情信息
 
 ## 2.地址
 ```https://openapi.bition.pro/exchange-open-api```
