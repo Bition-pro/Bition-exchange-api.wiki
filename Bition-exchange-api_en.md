@@ -26,7 +26,7 @@
 
 * [/open/api/user/account](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#13-openapiuseraccount-get-the-balance-of-your-accountget) —— Get the balance of your account
 
-* [/open/api/get_allticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#13-openapiuseraccount-get-the-balance-of-your-accountget) —— Get all market price
+* [/open/api/get_allticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#14-openapiget_allticker-get-all-market-price-get) —— Get all market price
 
 ## 2.Address
 ```https://openapi.bition.pro/exchange-open-api```
