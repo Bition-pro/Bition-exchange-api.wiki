@@ -26,6 +26,8 @@
 
 * [/open/api/user/account](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#13-openapiuseraccount-get-the-balance-of-your-accountget) —— Get the balance of your account
 
+* [/open/api/get_allticker](https://github.com/Bition-pro/Bition-exchange-api/wiki/Bition-exchange-api_en#13-openapiuseraccount-get-the-balance-of-your-accountget) —— Get all market price
+
 ## 2.Address
 ```https://openapi.bition.pro/exchange-open-api```
 
@@ -679,4 +681,131 @@ Response:
 }
 ```
 
+### 14) /open/api/get_allticker Get all market price (get)
+
+Response:
+
+|Key|Example|Description|
+|:---|:---|:---|
+|code|0||
+|msg|"suc"|code>0failed|
+|data|the example is as below||
+```
+{
+	"code": "0",
+	"msg": "suc",
+	"data": {
+		"date": 1539848798439,
+		"ticker": [{
+			"symbol": "ethbtc",
+			"high": 0.03181600,
+			"vol": 53.72000000,
+			"last": 0.0316510000000000,
+			"low": 0.03150100,
+			"buy": "0.031621",
+			"sell": "0.031694",
+			"rose": -0.00267834
+		}, {
+			"symbol": "btcusdt",
+			"high": 6783.15000000,
+			"vol": 0.67600000,
+			"last": 6738.4000000000000000,
+			"low": 6683.88000000,
+			"buy": "6734.57",
+			"sell": "6742.63",
+			"rose": -0.00313922
+		}, {
+			"symbol": "ethusdt",
+			"high": 215.46000000,
+			"vol": 37.88920000,
+			"last": 213.2700000000000000,
+			"low": 210.51000000,
+			"buy": "213.09",
+			"sell": "213.54",
+			"rose": -0.00513131
+		}, {
+			"symbol": "mvpusdt",
+			"high": 0.01511800,
+			"vol": 45937.80700000,
+			"last": 0.0148530000000000,
+			"low": 0.01348200,
+			"buy": "0.014768",
+			"sell": "0.014939",
+			"rose": 0.06771619
+		}, {
+			"symbol": "mvpeth",
+			"high": 0.00007075,
+			"vol": 10643184.93700000,
+			"last": 0.0000696200000000,
+			"low": 0.00006395,
+			"buy": "0.00006960",
+			"sell": "0.00006965",
+			"rose": 0.07289258
+		}, {
+			"symbol": "wicceth",
+			"high": 0.00131997,
+			"vol": 76457.64000000,
+			"last": 0.0010813200000000,
+			"low": 0.00086779,
+			"buy": "0.00065761",
+			"sell": "0.00149498",
+			"rose": -0.02639042
+		}, {
+			"symbol": "hteth",
+			"high": 0.00783640,
+			"vol": 10036.06000000,
+			"last": 0.0077406700000000,
+			"low": 0.00772429,
+			"buy": "0.00772027",
+			"sell": "0.00776762",
+			"rose": 0.00060367
+		}, {
+			"symbol": "htbtc",
+			"high": 0.00024769,
+			"vol": 10051.78000000,
+			"last": 0.0002451600000000,
+			"low": 0.00024423,
+			"buy": "0.00024452",
+			"sell": "0.00024546",
+			"rose": -0.00179153
+		}, {
+			"symbol": "bnbeth",
+			"high": 0.04838100,
+			"vol": 1667.71000000,
+			"last": 0.0478350000000000,
+			"low": 0.04738300,
+			"buy": "0.047683",
+			"sell": "0.048034",
+			"rose": 0.00297737
+		}, {
+			"symbol": "bnbbtc",
+			"high": 0.00153380,
+			"vol": 1662.48000000,
+			"last": 0.0015152000000000,
+			"low": 0.00150480,
+			"buy": "0.0015135",
+			"sell": "0.0015178",
+			"rose": -0.00105485
+		}, {
+			"symbol": "vcceth",
+			"high": 0.00011680,
+			"vol": 276115.00000000,
+			"last": 0.0001168000000000,
+			"low": 0.00011138,
+			"buy": "0.00011391",
+			"sell": "0.00011680",
+			"rose": 0.01186866
+		}, {
+			"symbol": "rwcteth",
+			"high": 0.01000000,
+			"vol": 0.30000000,
+			"last": 0.0100000000000000,
+			"low": 0.01000000,
+			"buy": "0.00200000",
+			"sell": "0.01500000",
+			"rose": 0E-8
+		}]
+	}
+}
+```
 
